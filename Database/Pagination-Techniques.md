@@ -290,3 +290,8 @@ public class OrderController {
 | **Kab use karein?** | Infinite scroll, feeds, transaction history (jahan jump to page 50 nahi chahiye). | Jab aap chahte hain ki frontend ko DB schema na pata chale. |
 
 Kya aap ismein **bidirectional pagination** (previous aur next dono buttons) ya **Spring Data JPA ke built-in `Window` / `ScrollPosition**` (jo Spring Boot 3.1+ mein aaya hai) ke baare mein bhi dekhna chahenge?
+
+
+
+<img width="1010" height="429" alt="image" src="https://github.com/user-attachments/assets/b88e86fc-12ac-4aa8-8b6e-166f925e9310" />
+
